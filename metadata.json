@@ -1,0 +1,6 @@
+{
+  "name": "Bangladeş Dönüşümü Yönetici Özeti",
+  "description": "Bangladeş'in 2030 dönüşümü için Türkçe ve İngilizce interaktif yönetici özeti: Adaptif Dönüşüm Mimarisi ve 6 Aylık Yapılandırma Modeli.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
